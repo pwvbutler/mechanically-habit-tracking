@@ -1,6 +1,6 @@
 # Mechanically Habit Tracking
 
-Modular, 3D printed mechanical habit tracker. The mechanism is based on one by [thang010146](https://www.youtube.com/@thang010146).
+Modular, 3D printed mechanical habit tracker. The push-turn mechanism is based on one by [thang010146](https://www.youtube.com/@thang010146).
 
 <p align="center"><img src="images/push_counters.jpg" alt="Four printed push counters with hexagon, round and square caps" width="500"></p>
 
