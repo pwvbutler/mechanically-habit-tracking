@@ -1,0 +1,17 @@
+# Mechanically Habit Tracking
+
+Modular, 3D printed mechanical habit tracker. The mechanism is based on one by [thang010146](https://www.youtube.com/@thang010146).
+
+![Four printed push counters with hexagon, round and square caps](images/push_counters.jpg)
+
+
+## Assembly
+
+1. Put a pen spring on the knub in the bottom of the housing
+2. Thread the keylock ring on the rotor and insert the rotor into the housing and onto the spring
+3. Insert the key pins. Helps to compress the spring rotor and rotate until can see groove through the keyhole
+4. Lock the key pins in place by pushing the ring on the rotor down into the holes above the keys. Note will want to test push the rotor before doing this to check the mechanism functions
+5. Add the cap
+6. Push the bezel on top
+
+Optionally can connect to other using the clips and the dove tail joints in the base of the housings
