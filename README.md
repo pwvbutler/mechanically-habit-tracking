@@ -4,6 +4,9 @@ Modular, 3D printed mechanical habit tracker. The push-turn mechanism is based o
 
 <p align="center"><img src="images/push_counters.jpg" alt="Four printed push counters with hexagon, round and square caps" width="500"></p>
 
+## Print Settings
+- 0.12 mm layer height (fine)
+- 15% infill
 
 ## Assembly
 
